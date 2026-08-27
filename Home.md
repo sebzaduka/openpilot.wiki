@@ -108,8 +108,8 @@ derived from xnor-tech, sunnypilot, and comma.ai openpilot, along with the
 fork-specific changes described above.
 
 > **This is alpha-quality software for research purposes, not a product. You
-> > are responsible for complying with local laws and regulations. No warranty is
-> > expressed or implied.**
+> are responsible for complying with local laws and regulations. No warranty is
+> expressed or implied.**
 
 The original openpilot license notice and indemnification terms are retained in
 the [license file](LICENSE).
