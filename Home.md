@@ -33,7 +33,7 @@ generally independent commits.
   behavior remain unchanged.
 
 - **Prevent angle control at parking-lot speeds** — Starts lateral
-  engagements in torque mode while stopped or below 0.6 m/s and delays the
+  engagements in torque mode while stopped or below 0.6 m/s (1.3 mph) and delays the
   cooperative handoff to angle control until the vehicle exceeds that speed in
   addition to meeting the existing readiness conditions. This avoids abrupt
   angle-control steering during zero or low-speed maneuvers which can
