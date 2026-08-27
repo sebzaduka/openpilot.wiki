@@ -100,3 +100,16 @@ it may be available through [comma connect](https://connect.comma.ai/). Road
 camera, CAN, GPS, IMU, magnetometer, thermal, crash, and operating-system data
 may be logged. Driver-facing camera and microphone data are logged only when
 explicitly enabled in settings. Users may disable data collection.
+
+## License and safety notice
+
+This repository is released under the [MIT License](LICENSE) and contains work
+derived from xnor-tech, sunnypilot, and comma.ai openpilot, along with the
+fork-specific changes described above.
+
+> **This is alpha-quality software for research purposes, not a product. You
+> > are responsible for complying with local laws and regulations. No warranty is
+> > expressed or implied.**
+
+The original openpilot license notice and indemnification terms are retained in
+the [license file](LICENSE).
